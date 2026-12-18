@@ -23,6 +23,11 @@ Apply these 10 micro-transitions when building polished web and app interfaces, 
 9. **Carousel depth:** Keep the centered card at 100% scale, full opacity, and sharp while adjacent side cards shrink (~80%), dim, and blur; swap focus smoothly on drag.
 10. **Delete collapse:** Briefly flash a deleted row red, animate its height and opacity to zero, and smoothly shift the rows below upward to close the gap.
 
+## Low-Power Devices and Older Browsers
+- Design every transition as progressive enhancement so core actions work cleanly without animations on older browsers or low-RAM/low-CPU devices.
+- Avoid heavy blur filters, large clip-path masks, or continuous layout recalculations when hardware acceleration is limited; fall back to simple opacity or instant state changes.
+- Test on constrained devices and older browser engines, and keep `prefers-reduced-motion` fallbacks instant and lightweight.
+
 ## Implementation Notes
 - Use GPU-composited transforms and opacity where possible so transitions stay smooth.
 - Respect `prefers-reduced-motion` by providing instant or subtle opacity fallbacks when reduced motion is enabled.

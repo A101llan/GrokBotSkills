@@ -21,6 +21,11 @@ Apply these 10 interaction and layout rules when designing, building, or reviewi
 9. **Hick's law:** Trim menus and option lists down to the essential actions so users decide faster.
 10. **Doherty threshold:** Respond to user input in under 400 ms using optimistic UI updates instead of waiting on the server.
 
+## Low-Power Devices and Older Browsers
+- Design every transition as progressive enhancement so core actions work cleanly without animations on older browsers or low-RAM/low-CPU devices.
+- Avoid heavy blur filters, large clip-path masks, or continuous layout recalculations when hardware acceleration is limited; fall back to simple opacity or instant state changes.
+- Test on constrained devices and older browser engines, and keep `prefers-reduced-motion` fallbacks instant and lightweight.
+
 ## Review Pass
 - Check each new screen, modal, menu, and interactive control against items 1–10 before shipping.
 - Respect `prefers-reduced-motion` when implementing motion rules 1–5.
