@@ -11,6 +11,7 @@ This repo holds agent skills. Each skill has its own folder with a `SKILL.md` fi
 - `design-principles/`: elicit, write, rank, apply, and evaluate a project's durable design principles, and decide when a decision needs the owner.
 - `project-goals/`: define measurable success goals for a project and its subsystems, review progress, and flag goal conflicts.
 - `empirical-research/`: research a new request or idea against the project principles and goals, check claims with evidence, and record the decision.
+- `marketing-engineering/`: grow a product with AI agents and open-source marketing tools instead of SaaS point tools.
 
 ## Project seed docs
 
